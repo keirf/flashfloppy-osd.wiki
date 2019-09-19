@@ -5,6 +5,11 @@ of LCD display.
 
 Most specifically: [FlashFloppy][FF]!
 
+![Amiga OSD](assets/osd_amiga.jpg)
+
+And a video example on Amstrad CPC (clicks through to Youtube):
+[![FF OSD on CPC](http://img.youtube.com/vi/XA5z1-U7veo/0.jpg)](http://www.youtube.com/watch?v=XA5z1-U7veo "FF OSD on CPC")
+
 ## Download
 - [**Download FF OSD**](Downloads)
 
