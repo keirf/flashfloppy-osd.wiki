@@ -45,4 +45,13 @@ In the below picture the green wire is KB_DATA and the blue wire is KB_CLOCK.
 
 ## A500 Rev 8
 
-All signals are available as for [Rev 6](#a500-rev-6)
+All signals are available as for [Rev 6](#a500-rev-6). However it may be easier
+to find the keyboard signals at the EMI filters introduced in this board
+revision, as they are often fitted less tightly to the board than RP501.
+
+**KB_DATA** is connected to E631 just in front of the keyboard
+connector. You can solder to either side of E631, but not the grounded
+middle pin.
+
+**KB_CLOCK** is connected to E632 immediately in front of E631. As with E631
+you may solder to either side.
