@@ -10,6 +10,13 @@ board identical to below:
 
 ![STM32 Blue Pill](assets/bluepill.jpg)
 
+The "Black Pill" will also work, and is approximately the same price.
+A further advantage is that it has mounting holes which may make it
+easier to physically mount the board. Instructions for programming would
+be similar to Blue Pill.
+
+![STM32 Black Pill](assets/blackpill.jpg)
+
 For programming you will need a USB-TTL adapter such as shown below,
 available for around £1-2 on Ebay. My own experience is with the
 PL2303HX-based adapters, which are automatically detected and
