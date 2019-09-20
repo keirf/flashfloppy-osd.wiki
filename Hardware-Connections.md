@@ -83,9 +83,9 @@ for wiring) unless in the FF OSD COnfiguration menus.
 
 **Optional:** Amiga key presses are forwarded to Gotek buttons when
 wired to the Gotek as follows:
-- Gotek Prev = **C13**
-- Gotek Next = **C14**
-- Gotek Select (Jumper JA) = **C15**
+- Gotek Prev = **A3**
+- Gotek Next = **A4**
+- Gotek Select (Jumper JA) = **A5**
 
 Be sure to solder/connect to the STM32-pin side of each button or jumper,
 rather than to the ground/GND side.
