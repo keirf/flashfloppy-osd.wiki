@@ -29,9 +29,12 @@ as follows:
 - CSYNC = **A8**
 - R,G,B = **B15** (NB. Connect via approx 270-ohm resistor!)
 
-The exact connection points will vary by machine model. In machines with
-no CSYNC, but which have separate HSYNC and VSYNC, the sync connections
-become:
+The exact connection points will vary by machine model.
+There may be a machine-specific wiki page for connections to your computer
+(eg [Amiga](Amiga-Connections)).
+
+In machines with no CSYNC, but which have separate HSYNC and VSYNC, the
+sync connections become:
 - HSYNC = **A8**
 - VSYNC = **B14**
 
@@ -67,8 +70,9 @@ serial line as follows:
 - KB_DATA = **B3**
 - KB_CLOCK = **B4**
 
-For example, this signals can be found at pins 39 and 40 of CIA-A (U7)
+These signals can be found at pins 39 and 40 of CIA-A (U7)
 on an Amiga 500. Or pins 43 and 44 of CIA-A (U7) on an Amiga 600 or 1200.
+**For more details and pictures see the [Amiga page](Amiga-Connections)**.
 
 Now the following key bindings take effect when L.Ctrl and L.Alt are held:
 - Left Arrow = Prev

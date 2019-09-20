@@ -4,6 +4,7 @@
 ## Installation
 - [Firmware Programming](Firmware-Programming)
 - [Hardware Connections](Hardware-Connections)
+- [Amiga Connections](Amiga-Connections)
 
 ## Support
 - [Building From Source](Building-From-Source)
