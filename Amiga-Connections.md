@@ -27,7 +27,7 @@ Green video out is found at the ferrite bead E432 near the video connector.
 CSYNC is found at a PCB via (aka through hole) very close to U7
 (CIA-A). It is quite easy to solder a wire through the via, making a
 strong solder joint. You can check that you have the correct via by
-checking for continuity to Paula pin 32 (eg multimeter "buzz test").
+checking for continuity to Denise pin 32 (eg multimeter "buzz test").
 
 In the below picture the orange wire is Green and the yellow wire is CSYNC.
 Note the heatshrink-insulated series resistor in the orange wire.
