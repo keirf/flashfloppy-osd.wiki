@@ -1,6 +1,8 @@
 - [General Notes](#general-notes)
 - [A500 Rev 6](#a500-rev-6)
 - [A500 Rev 8](#a500-rev-8)
+- [A1200 Rev 1](#a1200-rev-1)
+- [A1200 Rev 2](#a1200-rev-2)
 
 ## General Notes
 
@@ -55,3 +57,32 @@ middle pin.
 
 **KB_CLOCK** is connected to E632 immediately in front of E631. As with E631
 you may solder to either side.
+
+## A1200 Rev 1
+
+CSYNC and RGB signals are found at components near the video connector:
+- **E260R**: Red
+- **E259R**: Green
+- **E258R**: Blue
+- **E253R**: CSYNC
+
+![A1200 Rev 1.D1 video signals](assets/a1200_1d1_video.png)
+
+![A1200 Rev 1.D1 video signals](assets/a1200_1d1_video2.png)
+
+The keyboard signals are harder to solder to. They are located as follows:
+- **U7 Pin 43**: KB_DATA
+- **U7 Pin 44**: KB_CLOCK
+
+Either solder direct to pins of U7, or install an upturned through-hole
+PLCC socket and solder to socket pins:
+
+![A1200 Rev 1.D1 keyboard signals](assets/a1200_1d1_kbd.png)
+
+## A1200 Rev 2
+
+All signals are available as for [Rev 1](#a1200-rev-1). However it is easier
+to find the keyboard signals at test points on CN17, which is located near
+the trapdoor:
+- **CN17.1**: KB_CLOCK
+- **CN17.2**: KB_DATA
