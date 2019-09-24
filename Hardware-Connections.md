@@ -74,14 +74,19 @@ These signals can be found at pins 39 and 40 of CIA-A (U7)
 on an Amiga 500. Or pins 43 and 44 of CIA-A (U7) on an Amiga 600 or 1200.
 **For more details and pictures see the [Amiga page](Amiga-Connections)**.
 
-Now the following key bindings take effect when L.Ctrl and L.Alt are held:
-- Left Arrow = Prev
-- Right Arrow = Next
-- Up Arrow = Select
-- F1 = FF OSD Configuration Menu
+Now the following key bindings take effect when **L.Ctrl** and **L.Alt**
+are held:
+- **Left Arrow** = Prev
+- **Right Arrow** = Next
+- **Up Arrow** = Select
+- **Help** = FF OSD Configuration Menu
 
 Keys are forwarded to the Gotek (see [next section](#gotek-buttons)
 for wiring) unless in the FF OSD COnfiguration menus.
+
+**L.Ctrl+L.Alt+Return** steals the keyboard: hot keys
+will now work without needing to continue holding L.Ctrl and L.Alt. Press
+the same three-key combination to release the keyboard back to the Amiga.
 
 ## Gotek Buttons
 
