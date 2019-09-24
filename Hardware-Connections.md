@@ -9,7 +9,8 @@
 
 Connect to the Gotek display header as described in the [FlashFloppy
 wiki][ff_oled] for connecting an OLED display. In place of the OLED
-display you will connect FF OSD as follows (Signal = Pin):
+display (or alongside: see below!) you will connect FF OSD as follows
+(Signal = Pin):
 - SCL = **B6**
 - SDA = **B7**
 - VCC = **3.3**
@@ -21,6 +22,15 @@ place on the FF OSD board. Be careful not to allow the resistor legs to
 touch other pins!
 
 **Caution:** Do not connect **3.3** to 5v on the Gotek!
+
+**OSD alongside LCD/OLED:** (*FlashFloppy v3.4a and later only*)
+Place a jumper across pins **A0-A1**. This
+enables a custom I2C protocol supported only by FlashFloppy, giving
+an enhanced display and allowing use of an LCD or OLED at the same time
+as FF OSD. Dual display requires both FF OSD and the LCD/OLED to be
+connected to the Gotek display header, for example by creating splitter
+wires to connect each Gotek header pin to the LCD/OLED and to FF OSD. You
+may still require the 4.7k pull-up resistors on **B6** and **B7**.
 
 ## Video Sync and Output
 
@@ -41,7 +51,12 @@ sync connections become:
 ## Configuration: Rotary Encoder
 
 **Optional**: For initial configuration of FF OSD, you may temporarily
-connect a rotary encoder. See the encoder pins labelled below, and connect
+connect a rotary encoder.
+
+**Note**: This option is unavailable if **A0-A1** are jumpered for the
+custom OSD I2C protocol.
+
+See the encoder pins labelled below, and connect
 as follows:
 - CLK = **A0**
 - DT = **A1**
