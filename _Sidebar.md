@@ -4,7 +4,8 @@
 ## Installation
 - [Firmware Programming](Firmware-Programming)
 - [Hardware Connections](Hardware-Connections)
-- [Amiga Connections](Amiga-Connections)
+  - [Amiga Connections](Amiga-Connections)
+- [Configuring FF OSD](Configuring-FF-OSD)
 
 ## Support
 - [Building From Source](Building-From-Source)

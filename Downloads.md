@@ -3,8 +3,9 @@
 - **v1.3**: [(Download)][v1.3-zip] [(Notes)][v1.3-notes]
 
 1. [**Download**][v1.3-zip] the ZIP file
-2. [**Program**](Firmware-Programming) an STM32 Blue Pill board
-3. [**Connect**](Hardware-Connections) the Blue Pill to your host machine and Gotek
+2. [**Program**](Firmware-Programming) an STM32 board
+3. [**Connect**](Hardware-Connections) FF OSD to your host machine and Gotek
+4. [**Configure**](Configuring-FF-OSD) FF OSD
 
 ## Selected Old Releases
 

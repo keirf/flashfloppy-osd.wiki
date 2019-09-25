@@ -1,7 +1,5 @@
 - [Power and Display Data: Gotek](#power-and-display-data-gotek)
 - [Video Sync and Output](#video-sync-and-output)
-- [Configuration: Rotary Encoder](#configuration-rotary-encoder)
-- [Configuration: Serial Console](#configuration-serial-console)
 - [Amiga Keyboard](#amiga-keyboard)
 - [Gotek Buttons](#gotek-buttons)
 
@@ -25,7 +23,7 @@ touch other pins!
 
 **OSD alongside LCD/OLED:** (*FlashFloppy v3.4a and later only*)
 Place a jumper across pins **A0-A1**. This
-enables a custom I2C protocol supported only by FlashFloppy, giving
+enables a custom protocol supported only by FlashFloppy, giving
 an enhanced display and allowing use of an LCD or OLED at the same time
 as FF OSD. Dual display requires both FF OSD and the LCD/OLED to be
 connected to the Gotek display header, for example by creating splitter
@@ -47,35 +45,6 @@ In machines with no CSYNC, but which have separate HSYNC and VSYNC, the
 sync connections become:
 - HSYNC = **A8**
 - VSYNC = **B14**
-
-## Configuration: Rotary Encoder
-
-**Optional**: For initial configuration of FF OSD, you may temporarily
-connect a rotary encoder.
-
-**Note**: This option is unavailable if **A0-A1** are jumpered for the
-custom OSD I2C protocol.
-
-See the encoder pins labelled below, and connect
-as follows:
-- CLK = **A0**
-- DT = **A1**
-- SW = **A2**
-- GND = **G**
-
-If, in use, the encoder operates backwards to what is expected, swap the
-CLK and DT wires.
-
-![Rotary Encoder](assets/rotenc.png)
-
-## Configuration: Serial Console
-
-**Optional**: For initial configuration of FF OSD, you may temporarily
-connect a serial console. The connection method is the same as for
-[firmware programming](Firmware-Programming). Use a terminal program
-such as PuTTY or Python's miniterm utility to connect at 115200 baud,
-8 data bits, no parity, and 1 stop bit. Press the FF OSD reset button
-to view the current configuration and the serial key bindings.
 
 ## Amiga Keyboard
 
