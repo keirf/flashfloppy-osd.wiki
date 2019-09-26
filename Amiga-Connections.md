@@ -1,6 +1,7 @@
 - [General Notes](#general-notes)
 - [A500 Rev 6](#a500-rev-6)
 - [A500 Rev 8](#a500-rev-8)
+- [A600](#a600)
 - [A1200 Rev 1](#a1200-rev-1)
 - [A1200 Rev 2](#a1200-rev-2)
 
@@ -57,6 +58,25 @@ middle pin.
 
 **KB_CLOCK** is connected to E632 immediately in front of E631. As with E631
 you may solder to either side.
+
+## A600
+
+If using the A600's DB23 video connector, you can connect to the same
+components for keyboard, CSYNC and RGB as for
+[A1200 Rev 1](#a1200-rev-1). However note that although the CSYNC and RGB
+components are labelled the same and in approximately the same
+location, they are in slightly rearranged order on the A600 so
+**take care**!
+
+Alternative locations for the RGB signals, which work for *all* video
+outputs including composite and RF, are the non-grounded side of the
+following resistors:
+- **R211**: Red
+- **R212**: Green
+- **R213**: Blue
+
+These resistors are scattered near the video connector on the top side of
+the A600 motherboard.
 
 ## A1200 Rev 1
 
