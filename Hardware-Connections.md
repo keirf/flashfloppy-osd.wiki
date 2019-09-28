@@ -64,9 +64,11 @@ are held:
 - **Right Arrow** = Next
 - **Up Arrow** = Select
 - **Help** = FF OSD Configuration Menu
+- **Del** = Toggle OSD On/Off
 
-Keys are forwarded to the Gotek (see [next section](#gotek-buttons)
-for wiring) unless in the FF OSD COnfiguration menus.
+Arrow-key actions are forwarded to the Gotek (see [next
+section](#gotek-buttons) for wiring) unless in the FF OSD
+Configuration menus.
 
 **L.Ctrl+L.Alt+Return** steals the keyboard: hot keys
 will now work without needing to continue holding L.Ctrl and L.Alt. Press
