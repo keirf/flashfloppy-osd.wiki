@@ -1,8 +1,8 @@
 ## Latest Release
 
-- **v1.5**: [(Download)][v1.5-zip] [(Notes)][v1.5-notes]
+- **v1.6**: [(Download)][v1.6-zip] [(Notes)][v1.6-notes]
 
-1. [**Download**][v1.5-zip] the ZIP file
+1. [**Download**][v1.6-zip] the ZIP file
 2. [**Program**](Firmware-Programming) an STM32 board
 3. [**Connect**](Hardware-Connections) FF OSD to your host machine and Gotek
 4. [**Configure**](Configuring-FF-OSD) FF OSD
@@ -14,8 +14,8 @@
 
 You can also browse through all available releases [here][all].
 
-[v1.5-zip]: https://github.com/keirf/FF_OSD/releases/download/v1.5/FF_OSD-v1.5.zip
-[v1.5-notes]: https://github.com/keirf/FF_OSD/releases/tag/v1.5
+[v1.6-zip]: https://github.com/keirf/FF_OSD/releases/download/v1.6/FF_OSD-v1.6.zip
+[v1.6-notes]: https://github.com/keirf/FF_OSD/releases/tag/v1.6
 
 [v1.3-zip]: https://github.com/keirf/FF_OSD/releases/download/v1.3/FF_OSD-v1.3.zip
 [v1.3-notes]: https://github.com/keirf/FF_OSD/releases/tag/v1.3
