@@ -8,6 +8,7 @@
 - [Configuring FF OSD](Configuring-FF-OSD)
 
 ## Support
+- [Troubleshooting FAQ](Troubleshooting-FAQ)
 - [Building From Source](Building-From-Source)
 - [Facebook][facebook]
 
