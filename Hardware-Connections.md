@@ -66,24 +66,13 @@ are held:
 - **Help** = FF OSD Configuration Menu
 - **Del** = Toggle OSD On/Off
 
-Arrow-key actions are forwarded to the Gotek (see [next
-section](#gotek-buttons) for wiring) unless in the FF OSD
-Configuration menus.
+If using the custom I2C protocol (**A0-A1** jumpered), arrow-key
+actions are forwarded to the Gotek unless in the FF OSD Configuration
+menus.
 
 **L.Ctrl+L.Alt+Return** steals the keyboard: hot keys
 will now work without needing to continue holding L.Ctrl and L.Alt. Press
 the same three-key combination to release the keyboard back to the Amiga.
-
-## Gotek Buttons
-
-**Optional:** Amiga key presses are forwarded to Gotek buttons when
-wired to the Gotek as follows:
-- Gotek Prev = **A3**
-- Gotek Next = **A4**
-- Gotek Select (Jumper JA) = **A5**
-
-Be sure to solder/connect to the STM32-pin side of each button or jumper,
-rather than to the ground/GND side.
 
 [ff_oled]: https://www.github.com/keirf/FlashFloppy/wiki/Hardware-Mods#oled-display
 
