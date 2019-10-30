@@ -1,7 +1,17 @@
+- [Summary](#summary)
 - [Power and Display Data: Gotek](#power-and-display-data-gotek)
 - [Video Sync and Output](#video-sync-and-output)
 - [Amiga Keyboard](#amiga-keyboard)
 - [Gotek Buttons](#gotek-buttons)
+
+## Summary
+
+The following diagram summarises the connectivity options described
+in detail later in this page.
+
+![OSD connection summary](assets/osd_summary.jpg)
+
+[FULL RESOLUTION DIAGRAM HERE][hires]
 
 ## Power and Display Data: Gotek
 
@@ -75,4 +85,4 @@ will now work without needing to continue holding L.Ctrl and L.Alt. Press
 the same three-key combination to release the keyboard back to the Amiga.
 
 [ff_oled]: https://www.github.com/keirf/FlashFloppy/wiki/Hardware-Mods#oled-display
-
+[hires]: https://github.com/keirf/FF_OSD/wiki/assets/osd_summary.jpg
