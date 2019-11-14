@@ -6,7 +6,13 @@ To build and program FF OSD you will need the following parts:
 The "Blue Pill" is available very cheaply from many Chinese Ebay
 sellers for less than £2 including postage. The best search term is
 "*STM32F103C8T6 board*", sorted by lowest price first, and look for a
-board identical to below:
+board identical to below.
+
+**UPDATE**: Please be aware of [fake STM32 chips][STM32-Fakes] flooding
+the Chinese market. You may be advised to use a local source for your
+Blue Pill: For example, in UK they can be purchased for £3-4, you can more
+easily question a local seller, and you have wasted much less time if
+your chip does turn out to be fake.
 
 ![STM32 Blue Pill](assets/bluepill.jpg)
 
@@ -69,3 +75,5 @@ the current configuration and the serial key bindings.
 Note that there are other methods for configuring the firmware,
 via rotary encoder or Amiga keyboard. See the wiki page describing
 [Hardware Connections](Hardware-Connections).
+
+[STM32-Fakes]: https://github.com/keirf/Greaseweazle/wiki/STM32-Fakes
