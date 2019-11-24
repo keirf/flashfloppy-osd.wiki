@@ -24,10 +24,10 @@ display (or alongside: see below!) you will connect FF OSD as follows
 - VCC = **3.3**
 - GND = **G**
 
-Also note that SCL (**B6**) and SDA (**B7**) must each be pulled up 3.3v
-(**3.3**) via a 4.7k resistor. These two resistors can be soldered in
-place on the FF OSD board. Be careful not to allow the resistor legs to
-touch other pins!
+Also note that SCL (**B6**) and SDA (**B7**) must each be connected,
+by a separate 4.7k resistor, to 3.3v (**3.3**).  These two resistors
+can be soldered in place on the FF OSD board. Be careful not to allow
+the resistor legs to touch other pins!
 
 **Caution:** Do not connect **3.3** to 5v on the Gotek!
 
