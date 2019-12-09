@@ -76,7 +76,10 @@ following resistors:
 - **R213**: Blue
 
 These resistors are scattered near the video connector on the top side of
-the A600 motherboard.
+the A600 motherboard. In the photo below the RGB signals and CSYNC are
+brought to a female header taped onto the A600 board.
+
+![A600 video signals](assets/a600_video.jpg)
 
 ## A1200 Rev 1
 
