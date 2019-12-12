@@ -93,53 +93,54 @@ first configuration option.
 
 ### Sync Polarity
 
-Adjusts whether CSYNC (or HSYNC/VSYNC) are Active **High** **Low** or **Auto**
-signals. 
-The default (Active Low) is common for PAL/NTSC video.
-VGA typically uses Active High sync pulses.
-Auto will attempt to detect the sync polarity
+Specifies whether CSYNC (or HSYNC/VSYNC) are considered Active when:
+- **High**: commonly used for PAL/NTSC video
+- **Low**: commonly used for VGA
+- **Auto**: attempt to automatically detect the sync polarity
 
 ### Pixel Timing
 
-Adjusts the horizontal size of the picture to suit PAL/NTSC **15kHz** or **VGA**.
-**15kHz** uses a pixel clock of 9MHz for both SPI1 and SPI2 outputs
-**VGA** uses a pixel clock of 18MHz with SPI1 and 36MHz with SPI2
-**Auto** will attempt to determine it based on the current computer display
+Adjusts the horizontal size of the picture to suit PAL/NTSC or VGA:
+- **15kHz** (PAL/NTSC): 9MHz pixel clock (SPI1 and SPI2)
+- **VGA**: 18MHz pixel clock (SPI1); 36MHz pixel clock (SPI2)
+- **Auto**: determine pixel timing based on sync signal.
 
 ### Display Height
 
-Select the vertial size of the OSD.
-**Double** Uses line doubling to stretch the display to 2x normal.
-**Normal** Doesn't
+Select the vertial size of the OSD:
+- **Double**: Doubles each row to stretch the OSD vertically
+- **Normal**: Normal display height
 
 ### Display Enable
 
-FF_OSD can drive the RGB colour pin with a simple resistor from the SPI output pin.
-If you want to use an external video buffer or switcher PA15 is used to enable it.
+FF OSD can drive the RGB colour pin with a simple resistor from the SPI output pin.
+If you want to use an external video buffer or switcher, PA15 is used to drive the buffer's enable pin.
 This is especially useful if you need a stronger video drive than the STM32 
 is capable of or if you want to drive the Red and Blue components for a darker
 background.
-**None** is the default
-**PA15 Act.LOW** is used for driving an 74HC540 or 74HC125
-**PA15 Act.HIGH** is used for driving a 74HC126
-NOTE: a change of this option requires a **SAVE+RESET** to take effect
+- **None**: default direct connection to the SPI pin
+- **PA15 Act.LOW**: for driving a 74HC540 or 74HC125
+- **PA15 Act.HIGH**: for driving a 74HC126
+**NOTE:** a change of this option requires a **SAVE+RESET** to take effect
 
 ### Display Enable
 
-FF_OSD can output its video data on one of 2 output pins.
-**PB15/SPI2** is the default video output pin
-**PA7/SPI1** is an alternate video output pin that support hiher resolution VGA mode
-NOTE: a change of this option requires a **SAVE+RESET** to take effect
+FF OSD can output video data on one of two output pins.
+- **PB15/SPI2**: the default video output pin
+- **PA7/SPI1**: supports higher resolution VGA mode
+**NOTE:** a change of this option requires a **SAVE+RESET** to take effect
 
 ### Horizontal Offset
 
 Adjusts horizontal position of the OSD.
-This can also be altered real time with an amiga keyboard **L.Ctrl+L.Alt+A or D**
+This can also be altered in real time with an Amiga keyboard
+(**L.Ctrl+L.Alt+A** or **D**).
 
 ### Vertical Offset
 
 Adjusts vertical position of the OSD.
-This can also be altered real time with an amiga keyboard **L.Ctrl+L.Alt+W or S**
+This can also be altered in real time with an Amiga keyboard
+(**L.Ctrl+L.Alt+W** or **S**).
 
 ### LCD Rows and Min./Max. Columns
 
