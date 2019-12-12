@@ -93,17 +93,52 @@ first configuration option.
 
 ### Sync Polarity
 
-Adjusts whether CSYNC (or HSYNC/VSYNC) are **Active High** or **Active Low**
-signals. The default (Active Low) is most common and you are unlikely to
-need to adjust this option.
+Adjusts whether CSYNC (or HSYNC/VSYNC) are Active **High** **Low** or **Auto**
+signals. 
+The default (Active Low) is common for PAL/NTSC video.
+VGA typically uses Active High sync pulses.
+Auto will attempt to detect the sync polarity
+
+### Pixel Timing
+
+Adjusts the horizontal size of the picture to suit PAL/NTSC **15kHz** or **VGA**.
+**15kHz** uses a pixel clock of 9MHz for both SPI1 and SPI2 outputs
+**VGA** uses a pixel clock of 18MHz with SPI1 and 36MHz with SPI2
+
+### Display Height
+
+Select the vertial size of the OSD.
+**Double** Uses line doubling to stretch the display to 2x normal.
+**Normal** Doesn't
+
+### Display Enable
+
+FF_OSD can drive the RGB colour pin with a simple resistor from the SPI output pin.
+If you want to use an external video buffer or switcher PA15 is used to enable it.
+This is especially useful if you need a stronger video drive than the STM32 
+is capable of or if you want to drive the Red and Blue components for a darker
+background.
+**None** is the default
+**PA15 Act.LOW** is used for driving an 74HC540 or 74HC125
+**PA15 Act.HIGH** is used for driving a 74HC126
+NOTE: a change of this option requires a **SAVE+RESET** to take effect
+
+### Display Enable
+
+FF_OSD can output its video data on one of 2 output pins.
+**PB15/SPI2** is the default video output pin
+**PA7/SPI1** is an alternate video output pin that support hiher resolution VGA mode
+NOTE: a change of this option requires a **SAVE+RESET** to take effect
 
 ### Horizontal Offset
 
 Adjusts horizontal position of the OSD.
+This can also be altered real time with an amiga keyboard **L.Ctrl+L.Alt+A or D**
 
 ### Vertical Offset
 
 Adjusts vertical position of the OSD.
+This can also be altered real time with an amiga keyboard **L.Ctrl+L.Alt+W or S**
 
 ### LCD Rows and Min./Max. Columns
 
@@ -114,10 +149,11 @@ number of display columns is the configured minimum until the host
 sends data for a higher column, at which point the display is
 incrementally extended, up to the configured maximum.
 
-### Save / Use / Discard / Reset
+### Save / Save+Reset / Use / Discard / Factory Reset
 
 You can select whether to:
 - **Save** the new configuration to Flash
+- **Save+Reset** save to Flash and reset FF_OSD
 - **Use** the new configuration only until power is turned off
 - **Discard** the new configuration and return to previous
-- **Reset** to factory defaults (this is saved to Flash)
+- **Factory Reset** to factory defaults (this is saved to Flash)
