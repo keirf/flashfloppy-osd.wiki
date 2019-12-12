@@ -104,6 +104,7 @@ Auto will attempt to detect the sync polarity
 Adjusts the horizontal size of the picture to suit PAL/NTSC **15kHz** or **VGA**.
 **15kHz** uses a pixel clock of 9MHz for both SPI1 and SPI2 outputs
 **VGA** uses a pixel clock of 18MHz with SPI1 and 36MHz with SPI2
+**Auto** will attempt to determine it based on the current computer display
 
 ### Display Height
 
