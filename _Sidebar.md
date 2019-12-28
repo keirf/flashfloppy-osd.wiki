@@ -5,6 +5,7 @@
 - [Firmware Programming](Firmware-Programming)
 - [Hardware Connections](Hardware-Connections)
   - [Amiga Connections](Amiga-Connections)
+  - [Spectrum Connections](Spectrum-Connections)
 - [Configuring FF OSD](Configuring-FF-OSD)
 
 ## Support
