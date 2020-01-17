@@ -111,23 +111,24 @@ Select the vertial size of the OSD:
 - **Double**: Doubles each row to stretch the OSD vertically
 - **Normal**: Normal display height
 
-### Display Enable
-
-FF OSD can drive the RGB colour pin with a simple resistor from the SPI output pin.
-If you want to use an external video buffer or switcher, PA15 is used to drive the buffer's enable pin.
-This is especially useful if you need a stronger video drive than the STM32 
-is capable of or if you want to drive the Red and Blue components for a darker
-background.
-- **None**: default direct connection to the SPI pin
-- **PA15 Act.LOW**: for driving a 74HC540 or 74HC125
-- **PA15 Act.HIGH**: for driving a 74HC126
-**NOTE:** a change of this option requires a **SAVE+RESET** to take effect
-
-### Display Enable
+### Display Output
 
 FF OSD can output video data on one of two output pins.
 - **PB15/SPI2**: the default video output pin
 - **PA7/SPI1**: supports higher resolution VGA mode
+**NOTE:** a change of this option requires a **SAVE+RESET** to take effect
+
+### Display Enable
+
+FF OSD can drive the RGB colour pin with a simple resistor from the
+SPI output pin.  If you want to use an external video buffer or
+switcher, PA15 is used to drive the buffer's enable pin.  This is
+especially useful if you need a stronger video drive than the STM32 is
+capable of or if you want to drive the Red and Blue components for a
+darker background.
+- **None**: default direct connection to the SPI pin
+- **PA15 Act.LOW**: for driving a 74HC540 or 74HC125
+- **PA15 Act.HIGH**: for driving a 74HC126
 **NOTE:** a change of this option requires a **SAVE+RESET** to take effect
 
 ### Horizontal Offset
