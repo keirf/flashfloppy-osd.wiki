@@ -46,10 +46,11 @@ now operate:
 
 If you have connected to your FlashFloppy Gotek using the custom
 protocol (ie. pins **A0-A1** are jumpered) then you have access to
-OSD Configuration via the FlashFloppy eject menu.
-1. Eject the currently mounted disk image
-2. Select and confirm the option *Configure FF OSD*
-3. Your Gotek buttons and/or rotary encoder are now passed through to
+OSD Configuration via the FlashFloppy main menu.
+1. Remove any inserted USB stick from the Gotek.
+2. Press both buttons (or the third button, or rotary encoder).
+3. Select and confirm the option *Configure FF OSD*
+4. Your Gotek buttons and/or rotary encoder are now passed through to
    FF OSD until you power off, or eject your USB drive or SD card.
 
 ### Rotary Encoder
