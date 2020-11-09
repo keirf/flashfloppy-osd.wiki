@@ -32,7 +32,8 @@ the resistor legs to touch other pins!
 **Caution:** Do not connect **3.3** to 5v on the Gotek!
 
 **IMPORTANT:** When connecting to a FlashFloppy Gotek you should
-place a jumper across pins **A0-A1**. This enables a range of desirable
+place a jumper across pins **A0-A1** and run the latest stable release
+of FlashFloppy (latest v3.x). This enables a range of desirable
 features:
 - Enhanced 3 rows and up to 40 columns output
 - Gotek control via [Amiga keyboard](#amiga-keyboard)
