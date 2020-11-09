@@ -9,7 +9,7 @@ adapting to different video circuitries:
 There are several ways to access the configuration menu:
 - [Serial Console](#serial-console)
 - [Amiga Keyboard](#amiga-keyboard)
-- [Gotek Buttons](#gotek-buttons)
+- [FlashFloppy Gotek](#flashfloppy-gotek)
 - [Rotary Encoder](#rotary-encoder)
 
 ### Serial Console
@@ -42,11 +42,10 @@ now operate:
 - **L.Ctrl + L.Alt + Right Arrow** = Next
 - **L.Ctrl + L.Alt + Up Arrow** = Select
 
-### Gotek Buttons
+### FlashFloppy Gotek
 
-If you have connected to your FlashFloppy Gotek using the custom
-protocol (ie. pins **A0-A1** are jumpered) then you have access to
-OSD Configuration via the FlashFloppy main menu.
+If your OSD is connected to a FlashFloppy Gotek then you can configure
+OSD via the FlashFloppy main menu using your Gotek's input method.
 1. Remove any inserted USB stick from the Gotek.
 2. Press both buttons (or the third button, or rotary encoder).
 3. Select and confirm the option *Configure FF OSD*
@@ -55,9 +54,9 @@ OSD Configuration via the FlashFloppy main menu.
 
 ### Rotary Encoder
 
-**Note**: This option is unavailable if **A0-A1** are jumpered for the
-custom OSD protocol. Instead you can use your
-[Gotek buttons](#gotek-buttons)
+**Note**: This option is unavailable if connected to a FlashFloppy
+Gotek and with **A0-A1** jumpered. Instead you can configure via your
+[Gotek](#flashfloppy-gotek).
 
 See the encoder pins labelled below, and connect
 as follows:

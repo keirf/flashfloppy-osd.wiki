@@ -31,14 +31,19 @@ the resistor legs to touch other pins!
 
 **Caution:** Do not connect **3.3** to 5v on the Gotek!
 
-**OSD alongside LCD/OLED:** (*FlashFloppy v3.4a and later only*)
-Place a jumper across pins **A0-A1**. This
-enables a custom protocol supported only by FlashFloppy, giving
-an enhanced display and allowing use of an LCD or OLED at the same time
-as FF OSD. Dual display requires both FF OSD and the LCD/OLED to be
-connected to the Gotek display header, for example by creating splitter
-wires to connect each Gotek header pin to the LCD/OLED and to FF OSD. You
-may still require the 4.7k pull-up resistors on **B6** and **B7**.
+**IMPORTANT:** When connecting to a FlashFloppy Gotek you should
+place a jumper across pins **A0-A1**. This enables a range of desirable
+features:
+- Enhanced 3 rows and up to 40 columns output
+- Gotek control via [Amiga keyboard](#amiga-keyboard)
+- OSD configuration via Gotek input (buttons or rotary encoder)
+- I2C bus sharing with an LCD or OLED display
+
+**OSD alongside LCD/OLED:** Dual display requires both FF OSD and the
+LCD/OLED to be connected to the Gotek display header, for example by
+creating splitter wires to connect each Gotek header pin to the
+LCD/OLED and to FF OSD. You may still require the 4.7k pull-up
+resistors on **B6** and **B7**.
 
 ## Video Sync and Output
 
@@ -64,6 +69,9 @@ serial line as follows:
 - KB_DATA = **B3**
 - KB_CLOCK = **B4**
 
+**IMPORTANT:** Blue Pill pins **A0-A1** must be jumpered for
+keyboard controls to be forwarded to the Gotek.
+
 These signals can be found at pins 39 and 40 of CIA-A (U7)
 on an Amiga 500. Or pins 43 and 44 of CIA-A (U7) on an Amiga 600 or 1200.
 **For more details and pictures see the [Amiga page](Amiga-Connections)**.
@@ -75,10 +83,6 @@ are held:
 - **Up Arrow** = Select
 - **Help** = FF OSD Configuration Menu
 - **Del** = Toggle OSD On/Off
-
-If using the custom I2C protocol (**A0-A1** jumpered), arrow-key
-actions are forwarded to the Gotek unless in the FF OSD Configuration
-menus.
 
 **L.Ctrl+L.Alt+Return** steals the keyboard: hot keys
 will now work without needing to continue holding L.Ctrl and L.Alt. Press
