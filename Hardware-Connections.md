@@ -89,5 +89,5 @@ are held:
 will now work without needing to continue holding L.Ctrl and L.Alt. Press
 the same three-key combination to release the keyboard back to the Amiga.
 
-[ff_oled]: https://www.github.com/keirf/FlashFloppy/wiki/Hardware-Mods#oled-display
-[hires]: https://github.com/keirf/FF_OSD/wiki/assets/osd_summary.jpg
+[ff_oled]: https://www.github.com/keirf/flashfloppy/wiki/Hardware-Mods#oled-display
+[hires]: https://github.com/keirf/flashfloppy-osd/wiki/assets/osd_summary.jpg

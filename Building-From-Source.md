@@ -18,7 +18,7 @@ To install the prerequisites on Ubuntu:
 
 To build the FF OSD firmware:
 ```
- # git clone https://github.com/keirf/FF_OSD.git
+ # git clone https://github.com/keirf/flashfloppy-osd.git
  # cd FF_OSD
  # make dist
 ```

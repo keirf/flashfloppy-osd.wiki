@@ -20,6 +20,6 @@ LCD.
 FF OSD source code, and all binary releases, are freely redistributable
 in any form. Please see the [license][COPYING].
 
-[FF]: https://github.com/keirf/FlashFloppy/wiki
-[Downloads]: https://github.com/keirf/FF_OSD/wiki/Downloads
-[COPYING]: https://github.com/keirf/FF_OSD/blob/master/COPYING
+[FF]: https://github.com/keirf/flashfloppy/wiki
+[Downloads]: https://github.com/keirf/flashfloppy-osd/wiki/Downloads
+[COPYING]: https://github.com/keirf/flashfloppy-osd/blob/master/COPYING
