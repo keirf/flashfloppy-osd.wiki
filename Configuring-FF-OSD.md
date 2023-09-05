@@ -102,7 +102,7 @@ Specifies whether CSYNC (or HSYNC/VSYNC) are considered Active when:
 
 Adjusts the horizontal size of the picture to suit PAL/NTSC or VGA:
 - **15kHz** (PAL/NTSC): 9MHz pixel clock (SPI1 and SPI2)
-- **VGA**: 18MHz pixel clock (SPI1); 36MHz pixel clock (SPI2)
+- **VGA**: 36MHz pixel clock (SPI1); 18MHz pixel clock (SPI2)
 - **Auto**: determine pixel timing based on sync signal.
 
 ### Display Height
